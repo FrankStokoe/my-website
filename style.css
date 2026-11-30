@@ -656,4 +656,10 @@ color:#007BFF;
 .footer-inner a:first-child{text-align:left;}
 .footer-inner a:last-child{text-align:right;}
 
+.tile-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
 
